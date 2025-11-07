@@ -22,7 +22,7 @@ func main() {
 
 	fmt.Println("Input mathematical expression. For example: 3 + 5")
 	// Print prompt to enter a mathematical expression
-	// Печатаем приглашение для пользователя ввести математическое выражение
+	// Просим пользователя ввести математическое выражение
 
 	input, _ := reader.ReadString('\n')
 	// Read the line entered by the user until newline character ('\n')
